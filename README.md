@@ -17,7 +17,7 @@ Ce dépôt sert de **cobaye officiel** au TP : les étudiants le **forkent**, pu
 ## 🍴 Travailler sur ce dépôt
 
 1. **Forker** ce dépôt (bouton **Fork** en haut à droite)
-2. **Renommer** votre fork en `B1-Github-Actions-Prenom-Nom` (ex : `B1-Github-Actions-Jules-Martin`)
+2. **Renommer** votre fork selon la nomenclature : `B1-Github-Actions-Prenom-NOM` (ex : `B1-Github-Actions-Jules-MARTIN`)
 3. **Cloner** votre fork en local, puis c'est parti pour les missions
 
 ## 🏁 Feuille de route des missions
